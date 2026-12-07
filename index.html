@@ -98,7 +98,7 @@
     <h2>Get Alien Arcade on Android</h2>
     <p>Not on Google Play yet? Download the app directly — it installs like any app and works
       offline. New versions will appear here as they release.</p>
-    <p style="margin:14px 0 4px"><a class="cta" id="apkCta" href="https://github.com/rchouinard83/games/releases/latest">⬇ Download the latest Alien Arcade</a>
+    <p style="margin:14px 0 4px"><a class="cta" id="apkCta" href="https://github.com/rchouinard83/games/releases/download/latest/AlienArcade.apk">⬇ Download the latest Alien Arcade</a>
       <span style="color:var(--dim);font-size:.9rem">&nbsp;Android 8.0+ · ~3 MB · no ads</span></p>
     <p style="color:var(--dim);font-size:.92rem;margin-top:14px"><strong style="color:var(--ink)">Installing for the first time?</strong> Android asks
       once before installing apps from outside the Play Store: tap <em>Download APK</em>, open the file,
@@ -129,23 +129,5 @@
 
   <footer>© 2026 Panther Studios. All games original works.</footer>
 </main>
-<script>
-// Point the download button at the newest GitHub release automatically.
-// The href defaults to /releases/latest (GitHub redirects there), so the
-// button works even if this script never runs; when online we upgrade it to
-// the exact APK asset. The label always says "latest" — no hard-coded version.
-(async () => {
-  const link = document.getElementById("apkCta");
-  if (!link || !window.fetch) return;
-  try {
-    const r = await fetch("https://api.github.com/repos/rchouinard83/games/releases/latest",
-      { headers: { Accept: "application/vnd.github+json" } });
-    if (!r.ok) return;
-    const rel = await r.json();
-    const apk = (rel.assets || []).find((a) => /\.apk$/i.test(a.name || ""));
-    if (apk) link.href = apk.browser_download_url;
-  } catch { /* offline: the /releases/latest fallback still works */ }
-})();
-</script>
 </body>
 </html>
