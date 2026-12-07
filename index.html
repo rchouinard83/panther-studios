@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panther Studios — Indie HTML5 Games</title>
+<meta name="description" content="Panther Studios makes self-contained HTML5 arcade games. Play the Alien Arcade collection on Android.">
+<style>
+  :root { color-scheme: dark; --ink:#eef0ff; --dim:#9aa4c8; --good:#5dff9b; --line:#2c3758; --panel:#141436; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, sans-serif; color: var(--ink);
+    background: radial-gradient(ellipse at 50% -10%, #1d2450, #080b18 62%); min-height: 100dvh; }
+  main { max-width: 760px; margin: auto; padding: 32px 18px 60px; }
+  header { display: grid; justify-items: center; text-align: center; gap: 10px; padding: 26px 0 8px; }
+  .logo { width: 132px; height: 132px; }
+  h1 { margin: 4px 0 0; font-size: clamp(2rem, 7vw, 3rem); letter-spacing: -.03em; }
+  h1 span { color: var(--good); }
+  .tagline { color: var(--dim); font-size: 1.05rem; margin: 0; }
+  section { margin-top: 34px; }
+  h2 { font-size: 1.15rem; letter-spacing: .12em; text-transform: uppercase; color: #c8a4ff; }
+  p, li { color: #c9d3f0; line-height: 1.55; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
+  .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; padding: 0; margin: 12px 0 0; list-style: none; }
+  .games li { background: #171d3d; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; font-size: .92rem; }
+  .cta { display: inline-block; margin-top: 10px; padding: 12px 22px; border-radius: 12px; font-weight: 800;
+    background: var(--good); color: #06120c; text-decoration: none; }
+  footer { margin-top: 48px; text-align: center; color: var(--dim); font-size: .85rem; }
+  a { color: #7fe8ff; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <!-- Panther logo: black panther, green eyes -->
+    <svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Panther Studios logo: a black panther with green eyes">
+      <defs>
+        <radialGradient id="eyeGlow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#b6ffd0"/><stop offset="45%" stop-color="#5dff9b"/><stop offset="100%" stop-color="#1d7a4a"/>
+        </radialGradient>
+      </defs>
+      <circle cx="60" cy="60" r="56" fill="#101426" stroke="#2c3758" stroke-width="2"/>
+      <!-- ears -->
+      <path d="M28 44 L22 18 L48 32 Z" fill="#05060c"/>
+      <path d="M92 44 L98 18 L72 32 Z" fill="#05060c"/>
+      <path d="M30 40 L27 25 L42 33 Z" fill="#1d2440"/>
+      <path d="M90 40 L93 25 L78 33 Z" fill="#1d2440"/>
+      <!-- head -->
+      <path d="M60 30 C36 30 24 48 24 66 C24 88 40 102 60 102 C80 102 96 88 96 66 C96 48 84 30 60 30 Z" fill="#05060c"/>
+      <!-- subtle face sheen -->
+      <path d="M60 34 C42 34 30 49 30 65 C30 68 30.5 71 31.3 74 C40 66 49 62 60 62 C71 62 80 66 88.7 74 C89.5 71 90 68 90 65 C90 49 78 34 60 34 Z" fill="#0c1020"/>
+      <!-- eyes -->
+      <path d="M36 62 Q46 54 54 63 Q46 70 36 62 Z" fill="url(#eyeGlow)"/>
+      <path d="M84 62 Q74 54 66 63 Q74 70 84 62 Z" fill="url(#eyeGlow)"/>
+      <ellipse cx="45.5" cy="62.5" rx="2" ry="4.6" fill="#04170c"/>
+      <ellipse cx="74.5" cy="62.5" rx="2" ry="4.6" fill="#04170c"/>
+      <!-- nose + whiskers -->
+      <path d="M56 78 L64 78 L60 84 Z" fill="#232a48"/>
+      <g stroke="#232a48" stroke-width="1.4" stroke-linecap="round">
+        <path d="M30 76 L48 79"/><path d="M31 84 L48 83"/>
+        <path d="M90 76 L72 79"/><path d="M89 84 L72 83"/>
+      </g>
+    </svg>
+    <h1>Panther <span>Studios</span></h1>
+    <p class="tagline">Small games. Sharp claws. Made with care.</p>
+  </header>
+
+  <section class="card">
+    <h2>About us</h2>
+    <p>Panther Studios is an independent game studio building a family of quick, polished
+      arcade and puzzle games. Every game is crafted as a single, self-contained experience
+      that runs fast on phones — no installs inside installs, no ads interrupting play.</p>
+    <p>Our flagship collection, <strong>Alien Arcade</strong>, bundles 30+ games — from brick
+      breaking and downhill snowboarding to word puzzles and 3D billiards — in one Android app.</p>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=dev.rcho.arcade">Get Alien Arcade on Google Play</a>
+  </section>
+
+  <section>
+    <h2>The collection</h2>
+    <ul class="games">
+      <li>Alien Defense — tower defense</li>
+      <li>Alien Breakout — brick breaker</li>
+      <li>Alien Slopes — downhill snowboard</li>
+      <li>Alien Snake — rescue saucer</li>
+      <li>Alien Pool — 3D billiards</li>
+      <li>Alien Word Search — word puzzle</li>
+      <li>Alien Lockdown — arena puzzle</li>
+      <li>Alien Rocks — space shooter</li>
+      <li>…and many more</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Support</h2>
+    <p>Found a bug or have an idea? Every game has a <strong>Report a problem</strong> button in
+      its pause menu — it opens a pre-filled email to our support address with your device
+      details attached, so we can fix things fast.</p>
+    <p>General questions: <a href="mailto:pantherstudios.support@gmail.com">pantherstudios.support@gmail.com</a></p>
+  </section>
+
+  <footer>© 2026 Panther Studios. All games original works.</footer>
+</main>
+</body>
+</html>
